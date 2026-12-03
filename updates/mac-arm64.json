@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.4",
+  "currentRelease": "0.1.5",
   "releases": [
     {
-      "version": "0.1.4",
+      "version": "0.1.5",
       "updateTo": {
-        "version": "0.1.4",
-        "name": "Pipricot 0.1.4",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.4/Pipricot-0.1.4-mac-arm64.zip",
-        "notes": "Fixes Microsoft account setup when Outlook loads the mailbox identity late or uses a 24-hour clock. Generate a support bundle to download the full redacted bug report and recent Microsoft setup checks in one file.",
-        "pub_date": "2026-12-03T13:39:58.993444+00:00"
+        "version": "0.1.5",
+        "name": "Pipricot 0.1.5",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.5/Pipricot-0.1.5-mac-arm64.zip",
+        "notes": "Choose Check for Updates in the Pipricot menu or Settings \u2192 About. Available updates download automatically and a pop-up offers Restart and update or Later. Includes the Outlook setup fix and full bug report in support bundles.",
+        "pub_date": "2026-12-03T14:01:27.921095+00:00"
       }
     }
   ]
