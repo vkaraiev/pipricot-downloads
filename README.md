@@ -2,11 +2,11 @@
 
 ## Mac desktop
 
-Download the ZIP, move **Pipricot.app** to Applications, and open it. Requires an Apple silicon Mac on macOS 14.4 or later. Existing desktop users can replace the app in Applications after quitting. Your workspace stays on the Mac. Choose **Pipricot → Check for Updates** or open **Settings → About**. When a signed update is ready, choose **Restart and update** or **Later**. It also installs the next time you quit. [Download Mac 0.1.7](https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.7/Pipricot-0.1.7-mac-arm64.zip)
+Download the ZIP, move **Pipricot.app** to Applications, and open it. Requires an Apple silicon Mac on macOS 14.4 or later. Existing desktop users can replace the app in Applications after quitting. Your workspace stays on the Mac. Choose **Pipricot → Check for Updates** or open **Settings → About**. When a signed update is ready, choose **Restart and update** or **Later**. It also installs the next time you quit. [Download Mac 0.1.8](https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.8/Pipricot-0.1.8-mac-arm64.zip)
 
 ## Android preview
 
-Install the APK on Android 10 or later. If you already have the preview, install over it to keep your data. Open **Settings → About → Check for updates** to check immediately. Pipricot also checks while the workspace is open. Signed updates download on unmetered networks. Choose **Install update** or **Later** when a download is ready. Android may ask you to allow updates from Pipricot or confirm installation. [Download Android 0.5.8](https://github.com/vkaraiev/pipricot-downloads/releases/download/android-preview-v0.5.8/Pipricot-0.5.8-android-preview.apk)
+Install the APK on Android 10 or later. If you already have the preview, install over it to keep your data. Open **Settings → About → Check for updates** to check immediately. Pipricot also checks while the workspace is open. Signed updates download on unmetered networks. Choose **Install update** or **Later** when a download is ready. Android may ask you to allow updates from Pipricot or confirm installation. [Download Android 0.5.9](https://github.com/vkaraiev/pipricot-downloads/releases/download/android-preview-v0.5.9/Pipricot-0.5.9-android-preview.apk)
 
 ## Pipricot for CachyOS
 
