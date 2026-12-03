@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.3",
+  "currentRelease": "0.1.4",
   "releases": [
     {
-      "version": "0.1.3",
+      "version": "0.1.4",
       "updateTo": {
-        "version": "0.1.3",
-        "name": "Pipricot 0.1.3",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.3/Pipricot-0.1.3-mac-arm64.zip",
-        "notes": "Private Telegram calls show the contact name in the live transcript, audio meter, and saved meeting. This notarized Apple silicon release adds signed background updates that apply when you quit Pipricot.",
-        "pub_date": "2026-12-03T12:18:53.897778+00:00"
+        "version": "0.1.4",
+        "name": "Pipricot 0.1.4",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.4/Pipricot-0.1.4-mac-arm64.zip",
+        "notes": "Fixes Microsoft account setup when Outlook loads the mailbox identity late or uses a 24-hour clock. Generate a support bundle to download the full redacted bug report and recent Microsoft setup checks in one file.",
+        "pub_date": "2026-12-03T13:39:58.993444+00:00"
       }
     }
   ]
