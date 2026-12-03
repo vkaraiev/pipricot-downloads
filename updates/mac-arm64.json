@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.5",
+  "currentRelease": "0.1.6",
   "releases": [
     {
-      "version": "0.1.5",
+      "version": "0.1.6",
       "updateTo": {
-        "version": "0.1.5",
-        "name": "Pipricot 0.1.5",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.5/Pipricot-0.1.5-mac-arm64.zip",
-        "notes": "Choose Check for Updates in the Pipricot menu or Settings \u2192 About. Available updates download automatically and a pop-up offers Restart and update or Later. Includes the Outlook setup fix and full bug report in support bundles.",
-        "pub_date": "2026-12-03T14:01:27.921095+00:00"
+        "version": "0.1.6",
+        "name": "Pipricot 0.1.6",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.6/Pipricot-0.1.6-mac-arm64.zip",
+        "notes": "Fixes Outlook Mail verification when a search result shows only a clock and its tooltip contains a date like Thu 2026-12-03 16:37. Pipricot also waits for Outlook to finish rendering search rows before verifying them. Open Settings \u2192 Accounts and retry Microsoft sign-in. Existing Mac users can choose Pipricot \u2192 Check for Updates.",
+        "pub_date": "2026-12-03T16:13:59.723141+00:00"
       }
     }
   ]
