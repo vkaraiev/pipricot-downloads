@@ -2,11 +2,11 @@
 
 ## Mac desktop
 
-Download the ZIP, move **Pipricot.app** to Applications, and open it. Requires an Apple silicon Mac on macOS 14.4 or later. Existing desktop users can replace the app in Applications after quitting. Your workspace stays on the Mac. Pipricot checks for signed updates while open and installs them on a normal quit. [Download Mac 0.1.3](https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.3/Pipricot-0.1.3-mac-arm64.zip)
+Download the ZIP, move **Pipricot.app** to Applications, and open it. Requires an Apple silicon Mac on macOS 14.4 or later. Existing desktop users can replace the app in Applications after quitting. Your workspace stays on the Mac. Pipricot checks for signed updates while open and installs them on a normal quit. [Download Mac 0.1.4](https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.4/Pipricot-0.1.4-mac-arm64.zip)
 
 ## Android preview
 
-Install the APK on Android 10 or later. If you already have the preview, install over it to keep your data. Pipricot checks for updates while the workspace is open and downloads them on unmetered networks. Android may ask you to allow updates from Pipricot or confirm installation. [Download Android 0.5.4](https://github.com/vkaraiev/pipricot-downloads/releases/download/android-preview-v0.5.4/Pipricot-0.5.4-android-preview.apk)
+Install the APK on Android 10 or later. If you already have the preview, install over it to keep your data. Pipricot checks for updates while the workspace is open and downloads them on unmetered networks. Android may ask you to allow updates from Pipricot or confirm installation. [Download Android 0.5.5](https://github.com/vkaraiev/pipricot-downloads/releases/download/android-preview-v0.5.5/Pipricot-0.5.5-android-preview.apk)
 
 ## Pipricot for CachyOS
 
