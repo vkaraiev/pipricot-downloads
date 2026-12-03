@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.8",
+  "currentRelease": "0.1.9",
   "releases": [
     {
-      "version": "0.1.8",
+      "version": "0.1.9",
       "updateTo": {
-        "version": "0.1.8",
-        "name": "Pipricot 0.1.8",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.8/Pipricot-0.1.8-mac-arm64.zip",
-        "notes": "Mail, Calendar and Teams verify separately. Calendar imports readable events and retries skipped dates. Support bundles explain unreadable dates. Meeting recaps have more time to recognize existing tasks.",
-        "pub_date": "2026-12-03T18:57:11.813542+00:00"
+        "version": "0.1.9",
+        "name": "Pipricot 0.1.9",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.9/Pipricot-0.1.9-mac-arm64.zip",
+        "notes": "Outlook Mail and Teams now import readable messages even if another result has an unreadable timestamp. Settings and support bundles report skipped results. Includes the Calendar recovery and independent verification fixes.",
+        "pub_date": "2026-12-03T19:10:52.435950+00:00"
       }
     }
   ]
