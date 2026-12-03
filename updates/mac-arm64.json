@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.9",
+  "currentRelease": "0.1.10",
   "releases": [
     {
-      "version": "0.1.9",
+      "version": "0.1.10",
       "updateTo": {
-        "version": "0.1.9",
-        "name": "Pipricot 0.1.9",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.9/Pipricot-0.1.9-mac-arm64.zip",
-        "notes": "Outlook Mail and Teams now import readable messages even if another result has an unreadable timestamp. Settings and support bundles report skipped results. Includes the Calendar recovery and independent verification fixes.",
-        "pub_date": "2026-12-03T19:10:52.435950+00:00"
+        "version": "0.1.10",
+        "name": "Pipricot 0.1.10",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.10/Pipricot-0.1.10-mac-arm64.zip",
+        "notes": "Sync project-scoped Claude Code, Codex and Git activity on desktop. Pair selected Claude or ChatGPT web conversations, inspect source coverage and meeting overlaps, and export dated evidence for hours reports. Also fixes workbook attachments in Claude chat and macOS screen capture.",
+        "pub_date": "2026-12-03T23:32:15.308091+00:00"
       }
     }
   ]
