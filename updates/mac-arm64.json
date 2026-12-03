@@ -1,0 +1,15 @@
+{
+  "currentRelease": "0.1.3",
+  "releases": [
+    {
+      "version": "0.1.3",
+      "updateTo": {
+        "version": "0.1.3",
+        "name": "Pipricot 0.1.3",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.3/Pipricot-0.1.3-mac-arm64.zip",
+        "notes": "Private Telegram calls show the contact name in the live transcript, audio meter, and saved meeting. This notarized Apple silicon release adds signed background updates that apply when you quit Pipricot.",
+        "pub_date": "2026-12-03T12:18:53.897778+00:00"
+      }
+    }
+  ]
+}
