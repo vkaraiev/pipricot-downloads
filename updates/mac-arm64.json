@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.6",
+  "currentRelease": "0.1.7",
   "releases": [
     {
-      "version": "0.1.6",
+      "version": "0.1.7",
       "updateTo": {
-        "version": "0.1.6",
-        "name": "Pipricot 0.1.6",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.6/Pipricot-0.1.6-mac-arm64.zip",
-        "notes": "Fixes Outlook Mail verification when a search result shows only a clock and its tooltip contains a date like Thu 2026-12-03 16:37. Pipricot also waits for Outlook to finish rendering search rows before verifying them. Open Settings \u2192 Accounts and retry Microsoft sign-in. Existing Mac users can choose Pipricot \u2192 Check for Updates.",
-        "pub_date": "2026-12-03T16:13:59.723141+00:00"
+        "version": "0.1.7",
+        "name": "Pipricot 0.1.7",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.7/Pipricot-0.1.7-mac-arm64.zip",
+        "notes": "Reads Outlook Calendar events that show the date before the time range, including events that show the time inside a preview card. Improves Outlook Calendar verification for regional date formats, including year-first dates and 24-hour times. Pipricot waits for event labels to finish loading and reports more specific Calendar errors in support bundles. Retry the Microsoft connection in Settings \u2192 Accounts.",
+        "pub_date": "2026-12-03T17:38:20.753604+00:00"
       }
     }
   ]
