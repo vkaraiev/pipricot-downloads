@@ -2,7 +2,7 @@
 
 ## Mac desktop
 
-Download the ZIP, move **Pipricot.app** to Applications, and open it. Requires an Apple silicon Mac on macOS 14.4 or later. Existing desktop users can replace the app in Applications after quitting. Your workspace stays on the Mac. Choose **Pipricot → Check for Updates** or open **Settings → About**. When a signed update is ready, choose **Restart and update** or **Later**. It also installs the next time you quit. [Download Mac 0.1.12](https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.12/Pipricot-0.1.12-mac-arm64.zip)
+Download the ZIP, move **Pipricot.app** to Applications, and open it. Requires an Apple silicon Mac on macOS 14.4 or later. Existing desktop users can replace the app in Applications after quitting. Your workspace stays on the Mac. Choose **Pipricot → Check for Updates** or open **Settings → About**. When a signed update is ready, choose **Restart and update** or **Later**. It also installs the next time you quit. [Download Mac 0.1.13](https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.13/Pipricot-0.1.13-mac-arm64.zip)
 
 ## Android preview
 
