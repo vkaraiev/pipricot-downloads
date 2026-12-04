@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.10",
+  "currentRelease": "0.1.11",
   "releases": [
     {
-      "version": "0.1.10",
+      "version": "0.1.11",
       "updateTo": {
-        "version": "0.1.10",
-        "name": "Pipricot 0.1.10",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.10/Pipricot-0.1.10-mac-arm64.zip",
-        "notes": "Sync project-scoped Claude Code, Codex and Git activity on desktop. Pair selected Claude or ChatGPT web conversations, inspect source coverage and meeting overlaps, and export dated evidence for hours reports. Also fixes workbook attachments in Claude chat and macOS screen capture.",
-        "pub_date": "2026-12-03T23:32:15.308091+00:00"
+        "version": "0.1.11",
+        "name": "Pipricot 0.1.11",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.11/Pipricot-0.1.11-mac-arm64.zip",
+        "notes": "Shared Outlook calendars stay out of your personal schedule, and unedited generic Teams reply suggestions clear from Home. Rename projects or delete the last one while keeping its tasks. Company email domains now save and route new items. Browser call capture supports Deepgram speech-to-text keys that cannot issue streaming tokens.",
+        "pub_date": "2026-12-04T18:12:47.806160+00:00"
       }
     }
   ]
