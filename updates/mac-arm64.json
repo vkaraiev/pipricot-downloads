@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.11",
+  "currentRelease": "0.1.12",
   "releases": [
     {
-      "version": "0.1.11",
+      "version": "0.1.12",
       "updateTo": {
-        "version": "0.1.11",
-        "name": "Pipricot 0.1.11",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.11/Pipricot-0.1.11-mac-arm64.zip",
-        "notes": "Shared Outlook calendars stay out of your personal schedule, and unedited generic Teams reply suggestions clear from Home. Rename projects or delete the last one while keeping its tasks. Company email domains now save and route new items. Browser call capture supports Deepgram speech-to-text keys that cannot issue streaming tokens.",
-        "pub_date": "2026-12-04T18:12:47.806160+00:00"
+        "version": "0.1.12",
+        "name": "Pipricot 0.1.12",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.12/Pipricot-0.1.12-mac-arm64.zip",
+        "notes": "Outlook Web sync now restores personal meetings that were hidden under Unassigned Outlook events. Coworkers\u2019 shared calendars stay in their own optional layers. After updating, Pipricot rechecks the current week first.",
+        "pub_date": "2026-12-04T19:14:45.563003+00:00"
       }
     }
   ]
