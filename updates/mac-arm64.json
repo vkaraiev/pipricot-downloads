@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.12",
+  "currentRelease": "0.1.13",
   "releases": [
     {
-      "version": "0.1.12",
+      "version": "0.1.13",
       "updateTo": {
-        "version": "0.1.12",
-        "name": "Pipricot 0.1.12",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.12/Pipricot-0.1.12-mac-arm64.zip",
-        "notes": "Outlook Web sync now restores personal meetings that were hidden under Unassigned Outlook events. Coworkers\u2019 shared calendars stay in their own optional layers. After updating, Pipricot rechecks the current week first.",
-        "pub_date": "2026-12-04T19:14:45.563003+00:00"
+        "version": "0.1.13",
+        "name": "Pipricot 0.1.13",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.13/Pipricot-0.1.13-mac-arm64.zip",
+        "notes": "Open the linked task directly from proposed or scheduled blocks in Today and Calendar. Live inbox and invitation suggestions wait for a working cloud or local model. Pipricot clears older Teams placeholder replies, and you can skip a group of reply drafts with one Undo.",
+        "pub_date": "2026-12-04T21:07:44.843229+00:00"
       }
     }
   ]
