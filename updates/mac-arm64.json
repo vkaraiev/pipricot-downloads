@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.17",
+  "currentRelease": "0.1.18",
   "releases": [
     {
-      "version": "0.1.17",
+      "version": "0.1.18",
       "updateTo": {
-        "version": "0.1.17",
-        "name": "Pipricot 0.1.17",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.17/Pipricot-0.1.17-mac-arm64.zip",
-        "notes": "Meetings: Listening follows a call into the browser it runs in, so a Meet call joined in Edge or Arc after Listen on Mac gets its transcript.",
-        "pub_date": "2026-12-08T17:14:29.651740+00:00"
+        "version": "0.1.18",
+        "name": "Pipricot 0.1.18",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.18/Pipricot-0.1.18-mac-arm64.zip",
+        "notes": "Tasks: one control in each row's leading slot.",
+        "pub_date": "2026-12-08T21:42:42.618295+00:00"
       }
     }
   ]
