@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.18",
+  "currentRelease": "0.1.19",
   "releases": [
     {
-      "version": "0.1.18",
+      "version": "0.1.19",
       "updateTo": {
-        "version": "0.1.18",
-        "name": "Pipricot 0.1.18",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.18/Pipricot-0.1.18-mac-arm64.zip",
-        "notes": "Tasks: one control in each row's leading slot.",
-        "pub_date": "2026-12-08T21:42:42.618295+00:00"
+        "version": "0.1.19",
+        "name": "Pipricot 0.1.19",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.19/Pipricot-0.1.19-mac-arm64.zip",
+        "notes": "Agent: Settings \u2192 Agent \u2192 Autonomy shows how many times each action ran on its own, how many were undone, and when it last ran.",
+        "pub_date": "2026-12-08T21:48:03.655337+00:00"
       }
     }
   ]
