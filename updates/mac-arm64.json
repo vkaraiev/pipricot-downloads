@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.15",
+  "currentRelease": "0.1.16",
   "releases": [
     {
-      "version": "0.1.15",
+      "version": "0.1.16",
       "updateTo": {
-        "version": "0.1.15",
-        "name": "Pipricot 0.1.15",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.15/Pipricot-0.1.15-mac-arm64.zip",
-        "notes": "Tasks: Select several tasks and hand them to Claude Code together or as separate runs. With Close when live, the tasks Claude finished close themselves, in Asana too with a comment, once the work is live.",
-        "pub_date": "2026-12-07T18:23:42.672812+00:00"
+        "version": "0.1.16",
+        "name": "Pipricot 0.1.16",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.16/Pipricot-0.1.16-mac-arm64.zip",
+        "notes": "Tasks: Search task titles and contents with /. Microsoft: Outlook and Teams sign-in opens inside Pipricot and uses less memory. Calendar: Outlook Split view shows your own meetings.",
+        "pub_date": "2026-12-08T13:37:05.924237+00:00"
       }
     }
   ]
