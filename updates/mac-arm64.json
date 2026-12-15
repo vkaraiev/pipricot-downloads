@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.20",
+  "currentRelease": "0.1.21",
   "releases": [
     {
-      "version": "0.1.20",
+      "version": "0.1.21",
       "updateTo": {
-        "version": "0.1.20",
-        "name": "Pipricot 0.1.20",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.20/Pipricot-0.1.20-mac-arm64.zip",
-        "notes": "Ask questions during a meeting or from its recap and follow citations back to the source. This update also protects drafts and note edits, lets you start an email from People, and fixes stale search results, task estimates and settings navigation.",
-        "pub_date": "2026-12-14T21:59:00.129442+00:00"
+        "version": "0.1.21",
+        "name": "Pipricot 0.1.21",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.21/Pipricot-0.1.21-mac-arm64.zip",
+        "notes": "Give Pipricot a task from the header and add a message, meeting or document for context. Pick up a draft where you left off, follow progress while you work and reopen a finished task without losing the result. Choose which local tasks Pipricot can finish automatically. Messages and tracker changes still need your approval. Animations follow your Reduce Motion setting.",
+        "pub_date": "2026-12-15T07:36:44.738282+00:00"
       }
     }
   ]
