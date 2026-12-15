@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.22",
+  "currentRelease": "0.1.25",
   "releases": [
     {
-      "version": "0.1.22",
+      "version": "0.1.25",
       "updateTo": {
-        "version": "0.1.22",
-        "name": "Pipricot 0.1.22",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.22/Pipricot-0.1.22-mac-arm64.zip",
-        "notes": "Ask for a deck and get an editable PowerPoint. Choose a plan first or do the task in Pipricot. Preview Word, Excel and PDF files, and save a workspace design from a website, a sample file or your own settings. You can also choose from five templates. Review the result before sharing.",
-        "pub_date": "2026-12-15T14:01:37.166529+00:00"
+        "version": "0.1.25",
+        "name": "Pipricot 0.1.25",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.25/Pipricot-0.1.25-mac-arm64.zip",
+        "notes": "Choose Plan first to review steps, risks and decisions, or create an editable file immediately. Pipricot keeps unrelated tasks out of the plan. PowerPoint slides wrap bold text and links more naturally. You can also recover damaged Ukrainian meeting recaps.",
+        "pub_date": "2026-12-15T15:10:15.751950+00:00"
       }
     }
   ]
