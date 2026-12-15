@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.25",
+  "currentRelease": "0.1.26",
   "releases": [
     {
-      "version": "0.1.25",
+      "version": "0.1.26",
       "updateTo": {
-        "version": "0.1.25",
-        "name": "Pipricot 0.1.25",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.25/Pipricot-0.1.25-mac-arm64.zip",
-        "notes": "Choose Plan first to review steps, risks and decisions, or create an editable file immediately. Pipricot keeps unrelated tasks out of the plan. PowerPoint slides wrap bold text and links more naturally. You can also recover damaged Ukrainian meeting recaps.",
-        "pub_date": "2026-12-15T15:10:15.751950+00:00"
+        "version": "0.1.26",
+        "name": "Pipricot 0.1.26",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.26/Pipricot-0.1.26-mac-arm64.zip",
+        "notes": "Create an editable PowerPoint from a meeting task. Pipricot can find later decisions, add dated source notes and check disputed details before asking you. Automatically matched calendar entries use only schedule details. This update also improves file creation in Home and branded slide layouts.",
+        "pub_date": "2026-12-15T17:25:17.051619+00:00"
       }
     }
   ]
