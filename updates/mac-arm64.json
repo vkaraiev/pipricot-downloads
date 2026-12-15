@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.27",
+  "currentRelease": "0.1.28",
   "releases": [
     {
-      "version": "0.1.27",
+      "version": "0.1.28",
       "updateTo": {
-        "version": "0.1.27",
-        "name": "Pipricot 0.1.27",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.27/Pipricot-0.1.27-mac-arm64.zip",
-        "notes": "Pipricot now checks who joined a Teams call before linking it to an invitation. You can unlink a recording without changing the calendar event, notes or transcript. New plain-text Outlook emails can be sent after approval through your background sign-in.",
-        "pub_date": "2026-12-15T18:20:20.355266+00:00"
+        "version": "0.1.28",
+        "name": "Pipricot 0.1.28",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.28/Pipricot-0.1.28-mac-arm64.zip",
+        "notes": "Save a new plain-text email to Outlook Drafts without sending it. Jira and Asana now keep numbered lists, nested bullets, emphasis, mentions and web links. Today and Close the day show task source icons. Older notifications regain formatting during sync when their original text still matches.",
+        "pub_date": "2026-12-15T21:20:19.383818+00:00"
       }
     }
   ]
