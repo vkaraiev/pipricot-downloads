@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.30",
+  "currentRelease": "0.1.31",
   "releases": [
     {
-      "version": "0.1.30",
+      "version": "0.1.31",
       "updateTo": {
-        "version": "0.1.30",
-        "name": "Pipricot 0.1.30",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.30/Pipricot-0.1.30-mac-arm64.zip",
-        "notes": "Pipricot checks Claude Code access before work starts and tries to renew it quietly in the background. If Claude needs a new sign-in, choose Sign in to Claude Code on the task. Queued tasks wait without touching files and continue automatically once access is verified.",
-        "pub_date": "2026-12-16T14:01:29.103832+00:00"
+        "version": "0.1.31",
+        "name": "Pipricot 0.1.31",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.31/Pipricot-0.1.31-mac-arm64.zip",
+        "notes": "Import your brand from a website in File design \u2192 Your brand. PowerPoint now includes five designs, per-slide layouts, and editable charts and tables.",
+        "pub_date": "2026-12-16T20:48:51.215743+00:00"
       }
     }
   ]
