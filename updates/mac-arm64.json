@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.29",
+  "currentRelease": "0.1.30",
   "releases": [
     {
-      "version": "0.1.29",
+      "version": "0.1.30",
       "updateTo": {
-        "version": "0.1.29",
-        "name": "Pipricot 0.1.29",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.29/Pipricot-0.1.29-mac-arm64.zip",
-        "notes": "Pipricot suggests a next step beside direct requests and keeps your edits and selections steady as new activity arrives. Follow-ups now check each event against relevant commitments, show evidence for uncertain matches, and let you keep work open or undo a closure. In Telegram for macOS group calls, Pipricot can identify one confirmed speaker at a time. Turn on Speaker names under Settings \u2192 Listening \u2192 This Mac, allow Accessibility and keep the participant list visible.",
-        "pub_date": "2026-12-16T11:12:42.802061+00:00"
+        "version": "0.1.30",
+        "name": "Pipricot 0.1.30",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.30/Pipricot-0.1.30-mac-arm64.zip",
+        "notes": "Pipricot checks Claude Code access before work starts and tries to renew it quietly in the background. If Claude needs a new sign-in, choose Sign in to Claude Code on the task. Queued tasks wait without touching files and continue automatically once access is verified.",
+        "pub_date": "2026-12-16T14:01:29.103832+00:00"
       }
     }
   ]
