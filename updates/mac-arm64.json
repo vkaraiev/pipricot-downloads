@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.35",
+  "currentRelease": "0.1.36",
   "releases": [
     {
-      "version": "0.1.35",
+      "version": "0.1.36",
       "updateTo": {
-        "version": "0.1.35",
-        "name": "Pipricot 0.1.35",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.35/Pipricot-0.1.35-mac-arm64.zip",
-        "notes": "Calendar now removes canceled Outlook meetings after a complete sync. Check that reminders, join prompts, daily briefs and available time update, and that active or shared meetings stay in place.",
-        "pub_date": "2026-12-17T15:53:14.677416+00:00"
+        "version": "0.1.36",
+        "name": "Pipricot 0.1.36",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.36/Pipricot-0.1.36-mac-arm64.zip",
+        "notes": "Plan first has more room to write and check detailed plans. In Tasks, choose Export tasks and projects to download a workspace as JSON or a grouped list with an import plan. Include completed and canceled tasks if you need the full history.",
+        "pub_date": "2026-12-17T16:21:05.570543+00:00"
       }
     }
   ]
