@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.32",
+  "currentRelease": "0.1.33",
   "releases": [
     {
-      "version": "0.1.32",
+      "version": "0.1.33",
       "updateTo": {
-        "version": "0.1.32",
-        "name": "Pipricot 0.1.32",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.32/Pipricot-0.1.32-mac-arm64.zip",
-        "notes": "Plan first now gives detailed plans more room and retries once automatically if writing or verification gets cut off. Your instructions and any previous plan stay saved. Open a task and choose Plan first, or choose Retry plan on a previous interruption.",
-        "pub_date": "2026-12-17T00:04:25.536305+00:00"
+        "version": "0.1.33",
+        "name": "Pipricot 0.1.33",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.33/Pipricot-0.1.33-mac-arm64.zip",
+        "notes": "Pipricot now waits for Telegram to identify callers. Recent chats no longer supply a caller name or choose a company for the recording. With Speaker names enabled, keep the Telegram call window visible during the first minute to see the caller sooner. Earlier transcript lines update when the name arrives.",
+        "pub_date": "2026-12-17T10:45:24.065367+00:00"
       }
     }
   ]
