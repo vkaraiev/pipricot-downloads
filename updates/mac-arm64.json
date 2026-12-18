@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.36",
+  "currentRelease": "0.1.38",
   "releases": [
     {
-      "version": "0.1.36",
+      "version": "0.1.38",
       "updateTo": {
-        "version": "0.1.36",
-        "name": "Pipricot 0.1.36",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.36/Pipricot-0.1.36-mac-arm64.zip",
-        "notes": "Plan first has more room to write and check detailed plans. In Tasks, choose Export tasks and projects to download a workspace as JSON or a grouped list with an import plan. Include completed and canceled tasks if you need the full history.",
-        "pub_date": "2026-12-17T16:21:05.570543+00:00"
+        "version": "0.1.38",
+        "name": "Pipricot 0.1.38",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.38/Pipricot-0.1.38-mac-arm64.zip",
+        "notes": "PowerPoint fact checks now have more room to finish. If a response is cut short, Pipricot retries the check once without rewriting the slides. To retry an interrupted revision, open the task and choose Revise with AI, then Try again.",
+        "pub_date": "2026-12-18T14:29:59.021373+00:00"
       }
     }
   ]
