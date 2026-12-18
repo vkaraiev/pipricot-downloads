@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.38",
+  "currentRelease": "0.1.39",
   "releases": [
     {
-      "version": "0.1.38",
+      "version": "0.1.39",
       "updateTo": {
-        "version": "0.1.38",
-        "name": "Pipricot 0.1.38",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.38/Pipricot-0.1.38-mac-arm64.zip",
-        "notes": "PowerPoint fact checks now have more room to finish. If a response is cut short, Pipricot retries the check once without rewriting the slides. To retry an interrupted revision, open the task and choose Revise with AI, then Try again.",
-        "pub_date": "2026-12-18T14:29:59.021373+00:00"
+        "version": "0.1.39",
+        "name": "Pipricot 0.1.39",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.39/Pipricot-0.1.39-mac-arm64.zip",
+        "notes": "Meeting imports now check overlapping calls before filing. When the calendar match is uncertain, use File under to choose a company. Moving a meeting keeps its Inbox note and follow-ups together, and later syncs respect your choice.",
+        "pub_date": "2026-12-18T15:19:23.141658+00:00"
       }
     }
   ]
