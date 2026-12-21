@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.41",
+  "currentRelease": "0.1.42",
   "releases": [
     {
-      "version": "0.1.41",
+      "version": "0.1.42",
       "updateTo": {
-        "version": "0.1.41",
-        "name": "Pipricot 0.1.41",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.41/Pipricot-0.1.41-mac-arm64.zip",
-        "notes": "Pipricot asks fewer questions about optional details, remembers your coding app for each project, and lets you review website content before sharing it. If you switch accounts, Pipricot checks the new sign-in before asking you to continue.",
-        "pub_date": "2026-12-21T08:47:17.285028+00:00"
+        "version": "0.1.42",
+        "name": "Pipricot 0.1.42",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.42/Pipricot-0.1.42-mac-arm64.zip",
+        "notes": "Telegram routing now catches contacts entered in email rules. Try dragging the sidebar, copying text from Settings, and opening a meeting filed under a different company. Meeting colors follow the meeting. Tasks can use relevant Confluence tables shared in Teams during a call when the connected account has access. You can also choose which company an approved AI app can read.",
+        "pub_date": "2026-12-21T15:46:53.925854+00:00"
       }
     }
   ]
