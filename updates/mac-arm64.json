@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.39",
+  "currentRelease": "0.1.41",
   "releases": [
     {
-      "version": "0.1.39",
+      "version": "0.1.41",
       "updateTo": {
-        "version": "0.1.39",
-        "name": "Pipricot 0.1.39",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.39/Pipricot-0.1.39-mac-arm64.zip",
-        "notes": "Meeting imports now check overlapping calls before filing. When the calendar match is uncertain, use File under to choose a company. Moving a meeting keeps its Inbox note and follow-ups together, and later syncs respect your choice.",
-        "pub_date": "2026-12-18T15:19:23.141658+00:00"
+        "version": "0.1.41",
+        "name": "Pipricot 0.1.41",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.41/Pipricot-0.1.41-mac-arm64.zip",
+        "notes": "Pipricot asks fewer questions about optional details, remembers your coding app for each project, and lets you review website content before sharing it. If you switch accounts, Pipricot checks the new sign-in before asking you to continue.",
+        "pub_date": "2026-12-21T08:47:17.285028+00:00"
       }
     }
   ]
