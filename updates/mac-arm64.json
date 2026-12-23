@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.48",
+  "currentRelease": "0.1.49",
   "releases": [
     {
-      "version": "0.1.48",
+      "version": "0.1.49",
       "updateTo": {
-        "version": "0.1.48",
-        "name": "Pipricot 0.1.48",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.48/Pipricot-0.1.48-mac-arm64.zip",
-        "notes": "Harvest now restores missing apricots back to the day your workspace began. See each month fill a handwoven basket in golden light. Pick an apricot to see its day, or replay the harvest. Reduce Motion shows the finished basket.",
-        "pub_date": "2026-12-23T12:35:17.192455+00:00"
+        "version": "0.1.49",
+        "name": "Pipricot 0.1.49",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.49/Pipricot-0.1.49-mac-arm64.zip",
+        "notes": "When you return after Pipricot closes your day automatically, watch your new apricot land in the basket. Select the total to see that month in Harvest. With Reduce Motion, the filled basket appears right away.",
+        "pub_date": "2026-12-23T14:33:08.459849+00:00"
       }
     }
   ]
