@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.50",
+  "currentRelease": "0.1.51",
   "releases": [
     {
-      "version": "0.1.50",
+      "version": "0.1.51",
       "updateTo": {
-        "version": "0.1.50",
-        "name": "Pipricot 0.1.50",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.50/Pipricot-0.1.50-mac-arm64.zip",
-        "notes": "In Calendar, open a meeting and scroll through the full invitation and every Meeting prep section. Expand a note to read it to the end. Join and Listen stay within reach.",
-        "pub_date": "2026-12-23T15:20:13.196206+00:00"
+        "version": "0.1.51",
+        "name": "Pipricot 0.1.51",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.51/Pipricot-0.1.51-mac-arm64.zip",
+        "notes": "Scroll through long meeting notes, guest lists and reminders in small windows. Calendar and Today keep meeting actions within reach while you read. Use the arrow keys to follow suggestions in long lists.",
+        "pub_date": "2026-12-23T19:31:43.182474+00:00"
       }
     }
   ]
