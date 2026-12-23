@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.46",
+  "currentRelease": "0.1.47",
   "releases": [
     {
-      "version": "0.1.46",
+      "version": "0.1.47",
       "updateTo": {
-        "version": "0.1.46",
-        "name": "Pipricot 0.1.46",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.46/Pipricot-0.1.46-mac-arm64.zip",
-        "notes": "Move settings or a full workspace to another Mac from Settings \u2192 Data. Review the contents before importing. A task now keeps its work status in view while details and corrections expand as needed. New meeting notes and inbox suggestions appear without replaying older rows.",
-        "pub_date": "2026-12-22T22:52:51.512668+00:00"
+        "version": "0.1.47",
+        "name": "Pipricot 0.1.47",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.47/Pipricot-0.1.47-mac-arm64.zip",
+        "notes": "Pipricot now closes active days at midnight in your timezone. Planned or completed work, meetings, answered messages and kept promises count toward one apricot per day. Close early on Home, undo a close in Activity or turn it off in Settings \u2192 Companies \u2192 Timezone.",
+        "pub_date": "2026-12-23T11:15:49.025546+00:00"
       }
     }
   ]
