@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.49",
+  "currentRelease": "0.1.50",
   "releases": [
     {
-      "version": "0.1.49",
+      "version": "0.1.50",
       "updateTo": {
-        "version": "0.1.49",
-        "name": "Pipricot 0.1.49",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.49/Pipricot-0.1.49-mac-arm64.zip",
-        "notes": "When you return after Pipricot closes your day automatically, watch your new apricot land in the basket. Select the total to see that month in Harvest. With Reduce Motion, the filled basket appears right away.",
-        "pub_date": "2026-12-23T14:33:08.459849+00:00"
+        "version": "0.1.50",
+        "name": "Pipricot 0.1.50",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.50/Pipricot-0.1.50-mac-arm64.zip",
+        "notes": "In Calendar, open a meeting and scroll through the full invitation and every Meeting prep section. Expand a note to read it to the end. Join and Listen stay within reach.",
+        "pub_date": "2026-12-23T15:20:13.196206+00:00"
       }
     }
   ]
