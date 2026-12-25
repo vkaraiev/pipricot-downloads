@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.52",
+  "currentRelease": "0.1.53",
   "releases": [
     {
-      "version": "0.1.52",
+      "version": "0.1.53",
       "updateTo": {
-        "version": "0.1.52",
-        "name": "Pipricot 0.1.52",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.52/Pipricot-0.1.52-mac-arm64.zip",
-        "notes": "Scroll through long guest lists, meeting notes and replies to reach the last action in a dialog or side panel. In Search, Home and End bring the first and last results into view.",
-        "pub_date": "2026-12-24T13:07:18.017432+00:00"
+        "version": "0.1.53",
+        "name": "Pipricot 0.1.53",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.53/Pipricot-0.1.53-mac-arm64.zip",
+        "notes": "Long dropdowns and nested menus now scroll in compact windows. Try the last choice in Calendar, Inbox filing, and folder search with touch, a mouse, or the keyboard. Long names wrap within the menu.",
+        "pub_date": "2026-12-25T02:58:04.185529+00:00"
       }
     }
   ]
