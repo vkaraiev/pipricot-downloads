@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.54",
+  "currentRelease": "0.1.55",
   "releases": [
     {
-      "version": "0.1.54",
+      "version": "0.1.55",
       "updateTo": {
-        "version": "0.1.54",
-        "name": "Pipricot 0.1.54",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.54/Pipricot-0.1.54-mac-arm64.zip",
-        "notes": "Calendar and Mail keep long contact lists scrollable and show full names and addresses. Try adding guests by alternate email, scrolling through suggestions and switching quickly between Remind and Snooze.",
-        "pub_date": "2026-12-25T10:09:29.223005+00:00"
+        "version": "0.1.55",
+        "name": "Pipricot 0.1.55",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.55/Pipricot-0.1.55-mac-arm64.zip",
+        "notes": "Calendar keeps overnight meetings intact, preserves exact times when editing and handles daylight saving changes. Small screens keep all Calendar controls in view. Task dates and reminders are more reliable. The Confluence picker scrolls through long lists and waits for fresh results when you switch accounts or search.",
+        "pub_date": "2026-12-25T21:50:34.559797+00:00"
       }
     }
   ]
