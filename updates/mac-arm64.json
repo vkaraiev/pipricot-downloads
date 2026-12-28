@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.56",
+  "currentRelease": "0.1.57",
   "releases": [
     {
-      "version": "0.1.56",
+      "version": "0.1.57",
       "updateTo": {
-        "version": "0.1.56",
-        "name": "Pipricot 0.1.56",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.56/Pipricot-0.1.56-mac-arm64.zip",
-        "notes": "This release keeps unsent messages, task edits, and queued work through more interruptions. It improves sync after reconnecting, checks for calendar and approval changes before acting, and speeds up Home for large workspaces. Try reopening a draft, switching between devices, and resuming work after going offline.",
-        "pub_date": "2026-12-28T09:07:29.717011+00:00"
+        "version": "0.1.57",
+        "name": "Pipricot 0.1.57",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.57/Pipricot-0.1.57-mac-arm64.zip",
+        "notes": "Follow-ups load faster in large workspaces. Edits survive interrupted saves, and Pipricot checks the recipient and message again before sending. Weekly Review flags changed details before you act. This update also improves Inbox search, bulk Undo, and downloads with long filenames.",
+        "pub_date": "2026-12-28T13:34:24.284190+00:00"
       }
     }
   ]
