@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.58",
+  "currentRelease": "0.1.59",
   "releases": [
     {
-      "version": "0.1.58",
+      "version": "0.1.59",
       "updateTo": {
-        "version": "0.1.58",
-        "name": "Pipricot 0.1.58",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.58/Pipricot-0.1.58-mac-arm64.zip",
-        "notes": "Use Chrome or Edge for Microsoft passkeys in Settings \u2192 Accounts. Outlook and Teams now share one sign-in per organization. Tasks shows all open work separately from tasks due today or overdue. Teams call titles and search indexing for long documents are more reliable.",
-        "pub_date": "2026-12-28T19:53:46.069283+00:00"
+        "version": "0.1.59",
+        "name": "Pipricot 0.1.59",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.59/Pipricot-0.1.59-mac-arm64.zip",
+        "notes": "Sync with Android is faster. After the first sync, the Mac and phone exchange only changes. Tasks arrive before the full inbox, and you can refresh while a recording uploads. Update Android to 0.5.52 as well to get the faster sync.",
+        "pub_date": "2026-12-29T10:48:57.247927+00:00"
       }
     }
   ]
