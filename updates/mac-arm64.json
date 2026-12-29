@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.59",
+  "currentRelease": "0.1.60",
   "releases": [
     {
-      "version": "0.1.59",
+      "version": "0.1.60",
       "updateTo": {
-        "version": "0.1.59",
-        "name": "Pipricot 0.1.59",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.59/Pipricot-0.1.59-mac-arm64.zip",
-        "notes": "Sync with Android is faster. After the first sync, the Mac and phone exchange only changes. Tasks arrive before the full inbox, and you can refresh while a recording uploads. Update Android to 0.5.52 as well to get the faster sync.",
-        "pub_date": "2026-12-29T10:48:57.247927+00:00"
+        "version": "0.1.60",
+        "name": "Pipricot 0.1.60",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.60/Pipricot-0.1.60-mac-arm64.zip",
+        "notes": "Click \u201cDay closed\u201d to open the saved recap in Harvest, including days Pipricot closed automatically.\n\nAfter a Mac transfer, reconnect Outlook to the selected account and keep its messages and project. If Outlook returns a startup 401, Pipricot retries once and offers a link to check the mailbox in your browser.",
+        "pub_date": "2026-12-29T12:49:50.604233+00:00"
       }
     }
   ]
