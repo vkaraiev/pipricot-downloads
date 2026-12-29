@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.60",
+  "currentRelease": "0.1.61",
   "releases": [
     {
-      "version": "0.1.60",
+      "version": "0.1.61",
       "updateTo": {
-        "version": "0.1.60",
-        "name": "Pipricot 0.1.60",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.60/Pipricot-0.1.60-mac-arm64.zip",
-        "notes": "Click \u201cDay closed\u201d to open the saved recap in Harvest, including days Pipricot closed automatically.\n\nAfter a Mac transfer, reconnect Outlook to the selected account and keep its messages and project. If Outlook returns a startup 401, Pipricot retries once and offers a link to check the mailbox in your browser.",
-        "pub_date": "2026-12-29T12:49:50.604233+00:00"
+        "version": "0.1.61",
+        "name": "Pipricot 0.1.61",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.61/Pipricot-0.1.61-mac-arm64.zip",
+        "notes": "Click \u201cDay closed\u201d to open a saved recap in Harvest, including days Pipricot closed automatically. Home and Harvest now show the same recap even if two records share a timestamp.\n\nAfter a Mac transfer, reconnect Outlook to the selected account and keep its messages and project. If Outlook returns a startup 401, Pipricot retries once and offers a link to check the mailbox in your browser.",
+        "pub_date": "2026-12-29T13:07:59.090948+00:00"
       }
     }
   ]
