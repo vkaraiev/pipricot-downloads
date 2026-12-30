@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.61",
+  "currentRelease": "0.1.62",
   "releases": [
     {
-      "version": "0.1.61",
+      "version": "0.1.62",
       "updateTo": {
-        "version": "0.1.61",
-        "name": "Pipricot 0.1.61",
-        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.61/Pipricot-0.1.61-mac-arm64.zip",
-        "notes": "Click \u201cDay closed\u201d to open a saved recap in Harvest, including days Pipricot closed automatically. Home and Harvest now show the same recap even if two records share a timestamp.\n\nAfter a Mac transfer, reconnect Outlook to the selected account and keep its messages and project. If Outlook returns a startup 401, Pipricot retries once and offers a link to check the mailbox in your browser.",
-        "pub_date": "2026-12-29T13:07:59.090948+00:00"
+        "version": "0.1.62",
+        "name": "Pipricot 0.1.62",
+        "url": "https://github.com/vkaraiev/pipricot-downloads/releases/download/mac-arm64-v0.1.62/Pipricot-0.1.62-mac-arm64.zip",
+        "notes": "Sign in to Outlook and Teams together in your browser and use your passkey when Microsoft asks. Existing Microsoft connections stay in place.\n\nYou can now let a paired Android phone use your Claude or ChatGPT subscription while Pipricot is open on your Mac. Connect the subscription in App keys, then open Settings \u2192 Sign-in \u2192 Android phones and allow AI access for that phone. You can revoke access without interrupting workspace sync.\n\nPipricot also recognizes Telegram callers when the call label is blank.",
+        "pub_date": "2026-12-30T01:17:22.554810+00:00"
       }
     }
   ]
